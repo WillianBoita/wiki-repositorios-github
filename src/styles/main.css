@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: #2b3137;
+  overflow-x: hidden;
+}
+
+
+.roboto-slab {
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  padding: 9px;
+  height: 8vh;
+  min-height: 40px;
+}
+
+.logo {
+  height: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  width: 100vw;
+  height: 88vh;
+  margin-top: 8px;
+  background: radial-gradient(circle at center, #333, #2b3137);
+}
+
+.input {
+  border: 1px solid black;
+  border-radius: 12px;
+  height: 24px;
+  width: 35%;
+  padding: 8px;
+}
+
+.button {
+  cursor: pointer;
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid gray;
+  background-color: black;
+  color: white;
+}
+
+.repoList {
+  display: flex;
+  max-width: 100%;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  flex-direction: row;
+  color: white;
+}
+
+.repoItem {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 8px;
+  background-color: black;
+  border: 2px solid #333;
+  border-radius: 8px;
+  width: 30%;
+  height: fit-content;
+}
+
+.repoItem a {
+  text-decoration: none;
+}
